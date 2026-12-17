@@ -1,12 +1,94 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://studiorage.ch/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/index-en.html"/><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://studiorage.ch/index-en.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/index-en.html"/><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://studiorage.ch/legal.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://studiorage.ch/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://studiorage.ch/cookies.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-<url><loc>https://studiorage.ch/entreprises/</loc></url>
-<url><loc>https://studiorage.ch/legal-en.html</loc></url>
-<url><loc>https://studiorage.ch/privacy-en.html</loc></url>
-<url><loc>https://studiorage.ch/cookies-en.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://studiorage.ch/</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/index-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/"/>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/scmanufacture.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd6.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wsauto.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc3.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sclac.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wslife.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/scwrist.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/scblack.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst6.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc2.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch8.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst3.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch3.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd5.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch5.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst2.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/bt1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch2.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch7.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst1.webp</image:loc></image:image>
+</url>
+<url>
+<loc>https://studiorage.ch/index-en.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/index-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/"/>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/scmanufacture.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd6.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wsauto.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc3.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sclac.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wslife.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/scwrist.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/scblack.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst6.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc2.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch8.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst3.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch3.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/hd5.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch5.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst2.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/bt1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch2.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst4.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/gc1.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/sch7.webp</image:loc></image:image>
+<image:image><image:loc>https://studiorage.ch/images/portfolio/wst1.webp</image:loc></image:image>
+</url>
+<url>
+<loc>https://studiorage.ch/entreprises/</loc>
+
+<image:image><image:loc>https://studiorage.ch/entreprises/photos/yverdon.jpg</image:loc></image:image>
+</url>
+<url>
+<loc>https://studiorage.ch/legal.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/legal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/legal-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/legal.html"/>
+</url>
+<url>
+<loc>https://studiorage.ch/legal-en.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/legal.html"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/legal-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/legal.html"/>
+</url>
+<url>
+<loc>https://studiorage.ch/privacy.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/privacy-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/privacy.html"/>
+</url>
+<url>
+<loc>https://studiorage.ch/privacy-en.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/privacy-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/privacy.html"/>
+</url>
+<url>
+<loc>https://studiorage.ch/cookies.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/cookies.html"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/cookies-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/cookies.html"/>
+</url>
+<url>
+<loc>https://studiorage.ch/cookies-en.html</loc>
+<xhtml:link rel="alternate" hreflang="fr" href="https://studiorage.ch/cookies.html"/><xhtml:link rel="alternate" hreflang="en" href="https://studiorage.ch/cookies-en.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://studiorage.ch/cookies.html"/>
+</url>
 </urlset>
