@@ -544,5 +544,13 @@
 
 <script>(()=>{"use strict";const e=document.getElementById("contact-form");const t=document.getElementById("form-status");if(!e||!t)return;const r=e.querySelector('button[type="submit"]');const s=r?r.textContent:"";e.addEventListener("submit",async n=>{n.preventDefault();t.textContent="";t.classList.remove("is-success","is-error");if(!e.checkValidity()){e.reportValidity();return}const o=e.querySelector('input[name="website"]');if(o&&o.value.trim()!==""){return}if(r){r.disabled=true;r.textContent="Envoi en cours…"}try{const r=await fetch(e.action,{method:"POST",body:new FormData(e),headers:{Accept:"application/json"}});if(!r.ok){throw new Error("Formspree a refusé l’envoi.")}e.reset();t.textContent="Merci, votre message a bien été envoyé. Votre demande sera traitée très rapidement.";t.classList.add("is-success")}catch(e){console.error(e);t.textContent="L’envoi a échoué. Réessayez ou écrivez directement à hello@studiorage.ch.";t.classList.add("is-error")}finally{if(r){r.disabled=false;r.textContent=s}}})})();</script>
 
-</body>
+<script>
+if (window.self === window.top && ['studiorage.ch','www.studiorage.ch'].includes(location.hostname) && navigator.globalPrivacyControl !== true && navigator.doNotTrack !== '1') {
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = JSON.stringify({token: '0d3a0758235c41639ce460e0ce94cf2b', spa: false});
+  document.head.appendChild(beacon);
+}
+</script></body>
 </html>
