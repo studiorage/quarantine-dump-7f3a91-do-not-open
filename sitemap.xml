@@ -5,4 +5,8 @@
   <url><loc>https://studiorage.ch/legal.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://studiorage.ch/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://studiorage.ch/cookies.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://studiorage.ch/entreprises/</loc></url>
+<url><loc>https://studiorage.ch/legal-en.html</loc></url>
+<url><loc>https://studiorage.ch/privacy-en.html</loc></url>
+<url><loc>https://studiorage.ch/cookies-en.html</loc></url>
 </urlset>

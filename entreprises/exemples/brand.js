@@ -1,0 +1,1 @@
+/*! Studio Rage | studiorage.ch */const observe=new IntersectionObserver(e=>e.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");observe.unobserve(e.target)}}));document.querySelectorAll("article,.look,#s2 img").forEach(e=>observe.observe(e));

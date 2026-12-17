@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
+<head><meta name="robots" content="noindex">
+<meta charset="UTF-8"><script>(()=>{const o=location.hostname;if(location.protocol!=="file:"&&!["studiorage.ch","www.studiorage.ch","localhost","127.0.0.1","[::1]"].includes(o))location.replace("https://studiorage.ch/studio-rage-loader.html")})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Studio Rage — Loader</title>
 <style>
@@ -102,137 +102,7 @@
   </div>
 </div>
 
-<script>
-(function(){
-  const wordEl     = document.getElementById('word');
-  const studioWrap = document.getElementById('studioWrap');
-  const studioText = document.getElementById('studioText');
-  const stage      = document.getElementById('stage');
-
-  const FULL = "amouzegar".split('');
-  const DELETE_COUNT = 5; // deletes "amouz", leaves "egar"
-
-  let letters = [];
-
-  function makeLetter(ch){
-    const span = document.createElement('span');
-    span.className = 'letter';
-    const inner = document.createElement('span');
-    inner.className = 'ch';
-    inner.textContent = ch;
-    span.appendChild(inner);
-    return span;
-  }
-
-  // 1. Fade in "amouzegar" as a whole on the black background
-  function fadeInWord(){
-    FULL.forEach(ch=>{
-      const span = makeLetter(ch);
-      wordEl.appendChild(span);
-      letters.push(span);
-    });
-    requestAnimationFrame(()=> requestAnimationFrame(()=>{
-      letters.forEach(span => span.classList.add('in'));
-    }));
-    setTimeout(startDelete, 480);
-  }
-
-  // 2. Backspace-style undo delete of the first 5 letters ("amouz")
-  function deleteFront(count, done){
-    if(count === 0){ done(); return; }
-    const span = letters[0];
-
-    const w = span.getBoundingClientRect().width;
-    span.style.width = w + 'px';
-    span.classList.add('deleting');
-
-    requestAnimationFrame(()=> requestAnimationFrame(()=>{
-      span.style.width = '0px';
-    }));
-
-    setTimeout(()=>{
-      span.remove();
-      letters.shift();
-      deleteFront(count - 1, done);
-    }, 140);
-  }
-
-  function startDelete(){
-    deleteFront(DELETE_COUNT, ()=> setTimeout(reverseToRage, 180));
-  }
-
-  // 3. Reverse "egar" -> "rage" via FLIP animation
-  function reverseToRage(){
-    const first = letters.map(el => el.getBoundingClientRect());
-
-    const reversed = [...letters].reverse();
-    reversed.forEach(el => wordEl.appendChild(el));
-    letters = reversed;
-
-    const last = letters.map(el => el.getBoundingClientRect());
-    const n = letters.length;
-
-    letters.forEach((el, idx)=>{
-      const oldRect = first[n - 1 - idx];
-      const dx = oldRect.left - last[idx].left;
-      el.style.transition = 'none';
-      el.style.transform = 'translateX(' + dx + 'px)';
-    });
-
-    requestAnimationFrame(()=> requestAnimationFrame(()=>{
-      letters.forEach(el=>{
-        el.style.transition = 'transform .36s cubic-bezier(.65,0,.35,1)';
-        el.style.transform = 'translateX(0)';
-      });
-    }));
-
-    setTimeout(capitalizeR, 400);
-  }
-
-  // 4. Pop the leading "r" into capital "R"
-  function capitalizeR(){
-    const rSpan = letters[0];
-    const inner = rSpan.querySelector('.ch');
-    rSpan.classList.add('pop');
-    requestAnimationFrame(()=> rSpan.classList.add('up'));
-
-    setTimeout(()=>{ inner.textContent = 'R'; }, 100);
-    setTimeout(()=>{ rSpan.classList.remove('up'); }, 115);
-    setTimeout(()=>{
-      rSpan.classList.remove('pop');
-      slideStudio();
-    }, 240);
-  }
-
-  // 5. "Studio" slides in from behind the mask, settling left of "Rage"
-  function slideStudio(){
-    const w = studioText.getBoundingClientRect().width;
-    studioWrap.style.setProperty('--studio-w', w + 'px');
-    requestAnimationFrame(()=> studioWrap.classList.add('reveal'));
-    setTimeout(popBadge, 320);
-  }
-
-  // 5b. CH badge pops out, like the reference logo
-  function popBadge(){
-    const badge = document.getElementById('chBadge');
-    badge.classList.add('show');
-    setTimeout(finish, 480);
-  }
-
-  // 6. Hold, then fade to black
-  function finish(){
-    setTimeout(()=>{
-      stage.classList.add('fade-out');
-    }, 1000);
-    setTimeout(()=>{
-      // Hook point: remove/hide the loader from your real site here
-      document.dispatchEvent(new CustomEvent('loaderComplete'));
-    }, 1450);
-  }
-
-  fadeInWord();
-})();
-</script>
+<script>(function(){const t=document.getElementById("word");const e=document.getElementById("studioWrap");const n=document.getElementById("studioText");const s=document.getElementById("stage");const o="amouzegar".split("");const i=5;let a=[];function c(t){const e=document.createElement("span");e.className="letter";const n=document.createElement("span");n.className="ch";n.textContent=t;e.appendChild(n);return e}function m(){o.forEach(e=>{const n=c(e);t.appendChild(n);a.push(n)});requestAnimationFrame(()=>requestAnimationFrame(()=>{a.forEach(t=>t.classList.add("in"))}));setTimeout(r,480)}function u(t,e){if(t===0){e();return}const n=a[0];const s=n.getBoundingClientRect().width;n.style.width=s+"px";n.classList.add("deleting");requestAnimationFrame(()=>requestAnimationFrame(()=>{n.style.width="0px"}));setTimeout(()=>{n.remove();a.shift();u(t-1,e)},140)}function r(){u(i,()=>setTimeout(d,180))}function d(){const e=a.map(t=>t.getBoundingClientRect());const n=[...a].reverse();n.forEach(e=>t.appendChild(e));a=n;const s=a.map(t=>t.getBoundingClientRect());const o=a.length;a.forEach((t,n)=>{const i=e[o-1-n];const a=i.left-s[n].left;t.style.transition="none";t.style.transform="translateX("+a+"px)"});requestAnimationFrame(()=>requestAnimationFrame(()=>{a.forEach(t=>{t.style.transition="transform .36s cubic-bezier(.65,0,.35,1)";t.style.transform="translateX(0)"})}));setTimeout(l,400)}function l(){const t=a[0];const e=t.querySelector(".ch");t.classList.add("pop");requestAnimationFrame(()=>t.classList.add("up"));setTimeout(()=>{e.textContent="R"},100);setTimeout(()=>{t.classList.remove("up")},115);setTimeout(()=>{t.classList.remove("pop");p()},240)}function p(){const t=n.getBoundingClientRect().width;e.style.setProperty("--studio-w",t+"px");requestAnimationFrame(()=>e.classList.add("reveal"));setTimeout(f,320)}function f(){const t=document.getElementById("chBadge");t.classList.add("show");setTimeout(h,480)}function h(){setTimeout(()=>{s.classList.add("fade-out")},1e3);setTimeout(()=>{document.dispatchEvent(new CustomEvent("loaderComplete"))},1450)}m()})();</script>
 
 </body>
 </html>

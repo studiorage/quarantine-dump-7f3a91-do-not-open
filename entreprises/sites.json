@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pala",
+    "name": "Pala!",
+    "sector": "Restaurant",
+    "photo": 3,
+    "pages": 1
+  },
+  {
+    "id": "sauge",
+    "name": "Maison Sauge",
+    "sector": "Beauté",
+    "photo": 9,
+    "pages": 4
+  },
+  {
+    "id": "rive",
+    "name": "Rive Sonore",
+    "sector": "Festival",
+    "photo": 12,
+    "pages": 4
+  },
+  {
+    "id": "axe",
+    "name": "AXE / 08",
+    "sector": "Garage",
+    "photo": 15,
+    "pages": 1
+  },
+  {
+    "id": "sentier",
+    "name": "Les Traversées",
+    "sector": "Association",
+    "photo": 19,
+    "pages": 1
+  },
+  {
+    "id": "schaefer",
+    "name": "Schaefer & Companions",
+    "sector": "Horlogerie",
+    "photo": -1,
+    "pages": 0
+  },
+  {
+    "id": "zeste",
+    "name": "ZESTO",
+    "sector": "Boisson",
+    "photo": 33,
+    "pages": 1
+  },
+  {
+    "id": "orbe",
+    "name": "Orbe Conseil",
+    "sector": "Assurances",
+    "photo": 37,
+    "pages": 4
+  }
+]

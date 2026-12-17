@@ -1,0 +1,386 @@
+[
+  {
+    "id": "devis",
+    "title": "Devis en plusieurs étapes",
+    "cat": "Vente",
+    "target": "Artisans, rénovation",
+    "desc": "Choisissez les travaux et les dimensions, puis comparez le montant estimé à votre budget.",
+    "custom": "Étapes, conditions et barème",
+    "color": "#5254de",
+    "rates": 65,
+    "options": {
+      "job": [
+        "Peinture",
+        "Parquet",
+        "Fenêtres"
+      ],
+      "budget": 2000
+    }
+  },
+  {
+    "id": "chantier",
+    "title": "Budget de rénovation",
+    "cat": "Vente",
+    "target": "Bâtiment, entreprises générales",
+    "desc": "Comparez les finitions avant la visite de chantier.",
+    "custom": "Matériaux et coûts au m²",
+    "color": "#5254de",
+    "rates": 115,
+    "options": {
+      "work": [
+        "Séjour",
+        "Salle de bains",
+        "Cuisine"
+      ],
+      "area": 25
+    }
+  },
+  {
+    "id": "programme",
+    "title": "Agenda interactif",
+    "cat": "Planning",
+    "target": "Festivals, associations",
+    "desc": "Filtrez les événements et créez un programme à exporter dans votre calendrier.",
+    "custom": "Salles, horaires et intervenants",
+    "color": "#5254de",
+    "rates": 45,
+    "options": {
+      "events": [
+        [
+          0,
+          10,
+          "Atelier",
+          "Studio",
+          "Léa",
+          14
+        ],
+        [
+          0,
+          14,
+          "Rencontre",
+          "Parc",
+          "Noé",
+          60
+        ],
+        [
+          0,
+          20,
+          "Concert",
+          "Parc",
+          "Ana",
+          250
+        ],
+        [
+          1,
+          11,
+          "Atelier",
+          "Studio",
+          "Noé",
+          15
+        ],
+        [
+          1,
+          19,
+          "Concert",
+          "Scène B",
+          "Milo",
+          90
+        ],
+        [
+          3,
+          16,
+          "Rencontre",
+          "Studio",
+          "Léa",
+          24
+        ],
+        [
+          5,
+          20,
+          "Concert",
+          "Scène B",
+          "Ana",
+          90
+        ]
+      ]
+    }
+  },
+  {
+    "id": "inscription",
+    "title": "Inscription à un événement",
+    "cat": "Planning",
+    "target": "Conférences, festivals",
+    "desc": "Réunissez les choix de sessions et les places d’un groupe.",
+    "custom": "Quotas, sessions et accès",
+    "color": "#5254de",
+    "rates": 55,
+    "options": {
+      "event": [
+        "Forum PME",
+        "Festival Rive"
+      ]
+    }
+  },
+  {
+    "id": "rdv",
+    "title": "Prise de rendez-vous",
+    "cat": "Planning",
+    "target": "Beauté, garages",
+    "desc": "Choisissez une prestation et un créneau sans échange de mails.",
+    "custom": "Équipe, durée et horaires",
+    "color": "#5254de",
+    "rates": 95,
+    "options": {
+      "who": [
+        "Sam",
+        "Alex"
+      ],
+      "hour": [
+        "09:00",
+        "11:00",
+        "14:30",
+        "17:00"
+      ]
+    }
+  },
+  {
+    "id": "prix",
+    "title": "Calculateur de prix",
+    "cat": "Vente",
+    "target": "Nettoyage, paysagistes",
+    "desc": "Expliquez le coût d’une prestation selon la surface et le trajet.",
+    "custom": "Forfaits et kilométrage",
+    "color": "#5254de",
+    "rates": 3,
+    "options": {
+      "area": 80,
+      "hours": 2
+    }
+  },
+  {
+    "id": "produit",
+    "title": "Bureau en 3D",
+    "cat": "Vente",
+    "target": "Commerce, menuiserie",
+    "desc": "Tournez le modèle puis ajustez ses dimensions, ses finitions et ses accessoires.",
+    "custom": "Palette, matières et accessoires",
+    "color": "#5254de",
+    "rates": 240,
+    "options": {
+      "wood": [
+        "Chêne naturel",
+        "Noyer fumé",
+        "Frêne clair",
+        "Ébène",
+        "Cerisier"
+      ]
+    }
+  },
+  {
+    "id": "catalogue",
+    "title": "Comparateur de mobilier",
+    "cat": "Vente",
+    "target": "Industrie, commerce",
+    "desc": "Sélectionnez deux ou trois meubles pour comparer leurs dimensions et leur prix.",
+    "custom": "Familles et fiches produits",
+    "color": "#5254de",
+    "rates": 120,
+    "options": {
+      "items": [
+        [
+          "Alto",
+          "Sièges",
+          120,
+          "Chêne · 45 cm"
+        ],
+        [
+          "Bise",
+          "Sièges",
+          190,
+          "Noyer · 48 cm"
+        ],
+        [
+          "Jura",
+          "Tables",
+          520,
+          "Frêne · 160 cm"
+        ],
+        [
+          "Léman",
+          "Tables",
+          680,
+          "Chêne · 180 cm"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "location",
+    "title": "Location de matériel",
+    "cat": "Planning",
+    "target": "Outillage, événementiel",
+    "desc": "Vérifiez les quantités sur une période avant de chiffrer.",
+    "custom": "Parc, périodes bloquées et tarifs",
+    "color": "#5254de",
+    "rates": 48,
+    "options": {
+      "object": [
+        "Projecteur",
+        "Sonorisation"
+      ]
+    }
+  },
+  {
+    "id": "menu",
+    "title": "Menu à la carte",
+    "cat": "Vente",
+    "target": "Restauration",
+    "desc": "Composez votre commande, ajoutez des suppléments et vérifiez le total.",
+    "custom": "Carte, suppléments et régimes",
+    "color": "#5254de",
+    "rates": 18,
+    "options": {
+      "items": [
+        [
+          "Margherita",
+          "Tomate, mozzarella et basilic",
+          18
+        ],
+        [
+          "Tartufo",
+          "Champignons, crème et truffe",
+          24
+        ],
+        [
+          "Parma",
+          "Jambon cru, roquette et parmesan",
+          25
+        ],
+        [
+          "Tiramisù",
+          "Mascarpone, café et cacao",
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "crm",
+    "title": "Suivi des prospects",
+    "cat": "Gestion",
+    "target": "Commerces, services",
+    "desc": "Ajoutez un contact, puis ouvrez sa fiche pour planifier la relance ou changer son statut.",
+    "custom": "Étapes et relances",
+    "color": "#5254de",
+    "rates": 0,
+    "options": {
+      "states": [
+        "À contacter",
+        "Offre envoyée",
+        "Signé"
+      ]
+    }
+  },
+  {
+    "id": "pdf",
+    "title": "Devis PDF",
+    "cat": "Gestion",
+    "target": "Artisans, indépendants",
+    "desc": "Calculez les remises et préparez un devis imprimable.",
+    "custom": "Lignes, taxes et en-tête",
+    "color": "#5254de",
+    "rates": 95,
+    "options": {
+      "discount": 0,
+      "tax": 0
+    }
+  },
+  {
+    "id": "portail",
+    "title": "Espace client",
+    "cat": "Gestion",
+    "target": "Construction, agences",
+    "desc": "Regroupez étapes, documents et échanges au même endroit.",
+    "custom": "Jalons et documents",
+    "color": "#5254de",
+    "rates": 0,
+    "options": {
+      "proj": [
+        "Cuisine",
+        "Terrasse"
+      ]
+    }
+  },
+  {
+    "id": "intervention",
+    "title": "Suivi des interventions",
+    "cat": "Gestion",
+    "target": "Chauffage, sanitaire, garages",
+    "desc": "Attribuez une visite et consignez les travaux réalisés.",
+    "custom": "Priorités, équipes et tâches",
+    "color": "#5254de",
+    "rates": 0,
+    "options": {
+      "tech": [
+        "Alex",
+        "Noé",
+        "Sam"
+      ]
+    }
+  },
+  {
+    "id": "document",
+    "title": "Documents de terrain",
+    "cat": "Gestion",
+    "target": "Maintenance, nettoyage",
+    "desc": "Éditez un bon ou un rapport depuis le chantier.",
+    "custom": "Modèles et points de contrôle",
+    "color": "#5254de",
+    "rates": 0,
+    "options": {
+      "type": [
+        "Bon d’intervention",
+        "Rapport",
+        "Fiche de contrôle",
+        "Formulaire de visite"
+      ]
+    }
+  },
+  {
+    "id": "assistant",
+    "title": "Assistant d’orientation",
+    "cat": "Gestion",
+    "target": "PME, associations",
+    "desc": "Guidez chaque visiteur vers la prestation adaptée.",
+    "custom": "Questions et parcours",
+    "color": "#5254de",
+    "rates": 0,
+    "options": {
+      "faq": [
+        [
+          "Quel budget prévoir ?",
+          "Un module simple démarre à 290 CHF. Les intégrations avancées sont sur devis."
+        ],
+        [
+          "Garder mon site ?",
+          "Nous vérifions les accès et la compatibilité de votre site."
+        ],
+        [
+          "Comment suivre mes clients ?",
+          "Un CRM rassemble les dossiers et les relances."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pieces",
+    "title": "Demande de pièces",
+    "cat": "Vente",
+    "target": "Garages et ateliers",
+    "desc": "Choisissez les pièces sur photo et préparez une demande de disponibilité.",
+    "custom": "Références, quantités et véhicule",
+    "color": "#5254de",
+    "rates": 120,
+    "options": {}
+  }
+]

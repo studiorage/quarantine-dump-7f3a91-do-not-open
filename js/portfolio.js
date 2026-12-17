@@ -1,14 +1,1 @@
-(function initMaskedReveals() {
-    const revealItems = document.querySelectorAll(".reveal, .text-mask-reveal, .media-reveal-x, .media-reveal-y");
-    if (!revealItems.length) return;
-    if (!("IntersectionObserver" in window)) { revealItems.forEach(item => item.classList.add("is-visible")); return; }
-    const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (!entry.isIntersecting) return;
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-        });
-    }, { rootMargin: "0px 0px -7%", threshold: .08 });
-    revealItems.forEach(item => observer.observe(item));
-})();
-
+/*! Studio Rage | studiorage.ch */(function e(){const r=document.querySelectorAll(".reveal, .text-mask-reveal, .media-reveal-x, .media-reveal-y");if(!r.length)return;if(!("IntersectionObserver"in window)){r.forEach(e=>e.classList.add("is-visible"));return}const t=new IntersectionObserver(e=>{e.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("is-visible");t.unobserve(e.target)})},{rootMargin:"0px 0px -7%",threshold:.08});r.forEach(e=>t.observe(e))})();

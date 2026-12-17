@@ -1,0 +1,188 @@
+{
+  "settings": {
+    "defaultSize": "43",
+    "startCollection": "grand",
+    "startBezel": "solune",
+    "startMetal": "silver",
+    "startLeather": "#171719",
+    "lining": "#78533c",
+    "startDial": "black",
+    "medIndexFinish": "silver",
+    "medRimFinish": "silver",
+    "engraving": true,
+    "allowDials": false,
+    "light": true,
+    "ippure": false,
+    "ipsolunegrand": true,
+    "ipsolunemed": true,
+    "ipoctolunegrand": true,
+    "ipoctolunemed": true,
+    "scContrast": 113,
+    "scGlow": 41,
+    "scBrightness": 100,
+    "scLight": 100
+  },
+  "background": "#000000",
+  "dials": [
+    {
+      "art": "grand",
+      "id": "grand-Enamel_Blue",
+      "name": "ENL-A1",
+      "url": "dials/Enamel_Blue.webp",
+      "thumb": "dials/Enamel_Blue-small.webp",
+      "editable": true,
+      "default": true,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_Enamel_blue",
+      "name": "ENL-A1",
+      "url": "dials/MD_Enamel_blue.webp",
+      "thumb": "dials/MD_Enamel_blue-small.webp",
+      "editable": true,
+      "default": true,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-Straw_yellos",
+      "name": "MKT-S3",
+      "url": "dials/Straw_yellos.webp",
+      "thumb": "dials/Straw_yellos-small.webp",
+      "editable": true,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_Straw_3",
+      "name": "MKT-A3",
+      "url": "dials/MD_Straw_3.webp",
+      "thumb": "dials/MD_Straw_3-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_ENgraving",
+      "name": "ENG-A1",
+      "url": "dials/MD_ENgraving.webp",
+      "thumb": "dials/MD_ENgraving-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_Straw_1",
+      "name": "MKT-A1",
+      "url": "dials/MD_Straw_1.webp",
+      "thumb": "dials/MD_Straw_1-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_Straw_2",
+      "name": "MKT-A2",
+      "url": "dials/MD_Straw_2.webp",
+      "thumb": "dials/MD_Straw_2-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_Sol_silver",
+      "name": "MKT-S2",
+      "url": "dials/MD_Sol_silver.webp",
+      "thumb": "dials/MD_Sol_silver-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "med",
+      "id": "med-MD_Sol_blue",
+      "name": "MKT-S3",
+      "url": "dials/MD_Sol_blue.webp",
+      "thumb": "dials/MD_Sol_blue-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "grand",
+      "id": "grand-Grand_Art_MKT_3",
+      "name": "MKT-A3",
+      "url": "dials/Grand_Art_MKT_3.webp",
+      "thumb": "dials/Grand_Art_MKT_3-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "grand",
+      "id": "grand-Grand_Art_MKT_1",
+      "name": "MKT-A1",
+      "url": "dials/Grand_Art_MKT_1.webp",
+      "thumb": "dials/Grand_Art_MKT_1-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "grand",
+      "id": "grand-Grand_Art_MKT_2",
+      "name": "MKT-A2",
+      "url": "dials/Grand_Art_MKT_2.webp",
+      "thumb": "dials/Grand_Art_MKT_2-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "grand",
+      "id": "grand-Straw_Silver",
+      "name": "MKT-S3",
+      "url": "dials/Straw_Silver.webp",
+      "thumb": "dials/Straw_Silver-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "grand",
+      "id": "grand-STraw_NBlue",
+      "name": "MKT-S1",
+      "url": "dials/STraw_NBlue.webp",
+      "thumb": "dials/STraw_NBlue-small.webp",
+      "editable": false,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "grand",
+      "id": "grand-Straw_yellos",
+      "name": "MKT-S2",
+      "url": "dials/Straw_yellos.webp",
+      "thumb": "dials/Straw_yellos-small.webp",
+      "editable": true,
+      "default": false,
+      "sln": ""
+    },
+    {
+      "art": "pure",
+      "id": "pure-purple",
+      "name": "Imperial Purple",
+      "url": "assets/pure39-purple.webp",
+      "thumb": "assets/pure39-small.webp",
+      "editable": true,
+      "default": true,
+      "sln": ""
+    }
+  ]
+}

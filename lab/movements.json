@@ -1,0 +1,68 @@
+[
+  {
+    "brand": "ETA",
+    "ref": "2824",
+    "photo": "media/0.png",
+    "kind": 0,
+    "status": 0,
+    "price": null
+  },
+  {
+    "brand": "ETA",
+    "ref": "2892",
+    "photo": "media/1.png",
+    "kind": 1,
+    "status": 0,
+    "price": null
+  },
+  {
+    "brand": "ETA",
+    "ref": "7750",
+    "photo": "media/2.png",
+    "kind": 2,
+    "status": 2,
+    "price": null,
+    "diameter": 30,
+    "height": 7.9,
+    "hz": 4,
+    "jewels": 25,
+    "reserve": 48,
+    "source": "https://portal.eta.ch/fr/technicaldocuments/index/pdf/id/2080/"
+  },
+  {
+    "brand": "Sellita",
+    "ref": "SW200",
+    "photo": "media/3.png",
+    "kind": 0,
+    "status": 0,
+    "price": null
+  },
+  {
+    "brand": "Sellita",
+    "ref": "SW300-1",
+    "photo": "media/4.png",
+    "kind": 1,
+    "status": 0,
+    "price": null,
+    "diameter": 25.6,
+    "height": 3.6,
+    "hz": 4,
+    "jewels": 25,
+    "reserve": 56,
+    "source": "https://www.sellita.ch/images/documents/Catalogue2024_FR.pdf#page=42"
+  },
+  {
+    "brand": "Sellita",
+    "ref": "SW500",
+    "photo": "media/5.png",
+    "kind": 2,
+    "status": 2,
+    "price": null,
+    "diameter": 30,
+    "height": 7.9,
+    "hz": 4,
+    "jewels": 25,
+    "reserve": 62,
+    "source": "https://www.sellita.ch/images/documents/Catalogue2024_FR.pdf"
+  }
+]
