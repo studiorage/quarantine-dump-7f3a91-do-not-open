@@ -42,7 +42,7 @@
     .sr-dismiss{position:absolute;right:0;bottom:calc(100% + 12px);font-size:13px;padding:0 14px;height:40px;gap:8px}
     .sr-cinema a{color:white;text-decoration:underline}
     .sr-cinema p{margin:16px 0;text-align:center}
-    html:has(.sr-cinema[open]),html:has(.sr-cinema[open]) body{overflow:hidden!important}
+    html:has(.sr-cinema[open]){overflow:hidden!important;scrollbar-gutter:stable}
     @media(max-width:700px){.sr-cinema{width:94vw}}
     @media(max-height:480px){.sr-cinema{width:min(80vw,120vh,120dvh)}.sr-dismiss{bottom:calc(100% + 6px)}}
     @media(prefers-reduced-motion:reduce){.sr-watch,.sr-watch i{transition:none}.sr-watch.is-visible i{animation:none}}
