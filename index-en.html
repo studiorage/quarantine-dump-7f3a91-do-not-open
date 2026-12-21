@@ -59,7 +59,7 @@
 .sr-tools .sr-igg{width:min(16vw,68px)}
 }
 </style>
-<link rel="stylesheet" href="packshots-style.css"><script defer src="packshots-gallery.js"></script></head>
+<link rel="stylesheet" href="packshots-style.css"><script defer src="packshots-gallery.js"></script><link rel="stylesheet" href="sr-music.css"><script defer src="sr-music.js"></script></head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <canvas class="pointer-fire" id="pointer-fire" aria-hidden="true"></canvas>
@@ -73,14 +73,14 @@
     
     <header class="site-header" data-cms-section="header">
         <a class="wordmark" href="index.html" aria-label="Studio Rage home" data-cms-field="site-name" data-cms-type="text">Studio Rage</a>
-        <nav class="desktop-nav" aria-label="Primary navigation"><ul><li><a href="#work">Work</a></li><li><a href="#modules">Modules</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="/entreprises/" hreflang="fr-CH">Studio Rage PME</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+        <nav class="desktop-nav" aria-label="Primary navigation"><ul><li><div class="sr-work"><button type="button" aria-expanded="false" aria-controls="work-links-desktop">Work<svg viewBox="0 0 12 8" width="11" height="7" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></button><div class="sr-links" id="work-links-desktop" hidden><a href="#work">Images and videos</a><a href="#packshots">Product</a><a href="#creation-sonore">Music</a><a href="#websites">Websites</a><a href="#modules">Interactive modules</a></div></div></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="/entreprises/" hreflang="fr-CH">Studio Rage PME</a></li><li><a href="#contact">Contact</a></li></ul></nav>
         <a class="language-switch" href="index.html" lang="fr" hreflang="fr" aria-label="Version française">FR</a>
         <a class="button button--small" href="#contact">Start a project</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </header>
     <div class="menu-panel" id="mobile-menu" aria-hidden="true">
         <button class="menu-panel__close" type="button" aria-label="Close menu">Close</button>
-        <nav aria-label="Mobile navigation"><a href="#work">Work</a><a href="#modules">Modules</a><a href="#services">Services</a><a href="#about">About</a><a href="/entreprises/" hreflang="fr-CH">Studio Rage PME</a><a href="#contact">Contact</a></nav>
+        <nav aria-label="Mobile navigation"><div class="sr-work"><button type="button" aria-expanded="false" aria-controls="work-links-mobile">Work<svg viewBox="0 0 12 8" width="11" height="7" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></button><div class="sr-links" id="work-links-mobile" hidden><a href="#work">Images and videos</a><a href="#packshots">Product</a><a href="#creation-sonore">Music</a><a href="#websites">Websites</a><a href="#modules">Interactive modules</a></div></div><a href="#services">Services</a><a href="#about">About</a><a href="/entreprises/" hreflang="fr-CH">Studio Rage PME</a><a href="#contact">Contact</a></nav>
         <a class="menu-panel__language" href="index.html" lang="fr" hreflang="fr">Version française</a>
     </div>
     
@@ -229,6 +229,47 @@
  <div class="pk-main"><img loading="lazy" src="packshots-blue2.webp" alt=""><span aria-hidden="true">01 / 06</span></div>
  <div class="pk-rail"><div class="pk-thumbs"></div><div class="pk-choice"><div aria-live="polite">Blue</div><div><button type="button" data-colour="blue" style="--dial:#91b9df" aria-label="Blue" title="Blue" aria-pressed="true"></button><button type="button" data-colour="green" style="--dial:#9cc893" aria-label="Green" title="Green" aria-pressed="false"></button><button type="button" data-colour="red" style="--dial:#da8077" aria-label="Red" title="Red" aria-pressed="false"></button><button type="button" data-colour="sand" style="--dial:#d8c6a6" aria-label="Beige" title="Beige" aria-pressed="false"></button></div></div></div>
  </div><small>Original design studiorage.ch</small></section>
+<section class="section sr-music" id="creation-sonore" aria-labelledby="sr-music-title">
+ <div class="sr-music-head"><div><p class="eyebrow">Music for picture</p><h2 id="sr-music-title" class="section-title">Music.</h2></div>
+ <div class="sr-copy"><p>I grew up playing music and trained in computer-assisted composition. Drawing on the artists who inspire me and the rhythm of your images, I create short soundtracks for films and campaigns.</p><details><summary>How I compose</summary><p>My starting point is always a MIDI arrangement in FL Studio. I can write every part myself or split the work evenly between my MIDI parts and AI assistance. I use ACE Studio exclusively for this, to explore harmonies and effects and add voices or instruments I don’t have at hand.</p></details></div></div>
+ <div class="sr-records"><article class="sr-track" style="--low:#251276;--mid:#4070ff;--high:#99f7ee;--phase:79deg">
+  <button class="sr-play" type="button" aria-label="Play Soundtrack 1" aria-pressed="false">
+  <span class="sr-disc" aria-hidden="true"><span></span></span>
+  <span class="sr-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+  <div class="sr-trackname"><h3>Soundtrack 1</h3><time>0:40</time></div><small>Studio Rage</small>
+  <div class="sr-wave"><input type="range" min="0" max="40" value="0" step=".1" aria-label="Seek · Soundtrack 1"></div>
+  <audio preload="none" src="sr-bande-son-1.mp3"></audio></article><article class="sr-track" style="--low:#5a2035;--mid:#ff865c;--high:#ffdda0;--phase:158deg">
+  <button class="sr-play" type="button" aria-label="Play Soundtrack 2" aria-pressed="false">
+  <span class="sr-disc" aria-hidden="true"><span></span></span>
+  <span class="sr-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+  <div class="sr-trackname"><h3>Soundtrack 2</h3><time>0:29</time></div><small>Studio Rage</small>
+  <div class="sr-wave"><input type="range" min="0" max="29" value="0" step=".1" aria-label="Seek · Soundtrack 2"></div>
+  <audio preload="none" src="sr-bande-son-2.mp3"></audio></article><article class="sr-track" style="--low:#5c0e51;--mid:#ed3579;--high:#ffb695;--phase:237deg">
+  <button class="sr-play" type="button" aria-label="Play Soundtrack 3" aria-pressed="false">
+  <span class="sr-disc" aria-hidden="true"><span></span></span>
+  <span class="sr-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+  <div class="sr-trackname"><h3>Soundtrack 3</h3><time>0:39</time></div><small>Studio Rage</small>
+  <div class="sr-wave"><input type="range" min="0" max="39" value="0" step=".1" aria-label="Seek · Soundtrack 3"></div>
+  <audio preload="none" src="sr-bande-son-3.mp3"></audio></article><article class="sr-track" style="--low:#261073;--mid:#9245ff;--high:#8ce3ff;--phase:316deg">
+  <button class="sr-play" type="button" aria-label="Play Soundtrack 4" aria-pressed="false">
+  <span class="sr-disc" aria-hidden="true"><span></span></span>
+  <span class="sr-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+  <div class="sr-trackname"><h3>Soundtrack 4</h3><time>0:52</time></div><small>Studio Rage</small>
+  <div class="sr-wave"><input type="range" min="0" max="52" value="0" step=".1" aria-label="Seek · Soundtrack 4"></div>
+  <audio preload="none" src="sr-bande-son-4.mp3"></audio></article><article class="sr-track" style="--low:#083342;--mid:#3ba9a5;--high:#dcf6cd;--phase:395deg">
+  <button class="sr-play" type="button" aria-label="Play Soundtrack 5" aria-pressed="false">
+  <span class="sr-disc" aria-hidden="true"><span></span></span>
+  <span class="sr-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+  <div class="sr-trackname"><h3>Soundtrack 5</h3><time>0:32</time></div><small>Studio Rage</small>
+  <div class="sr-wave"><input type="range" min="0" max="32" value="0" step=".1" aria-label="Seek · Soundtrack 5"></div>
+  <audio preload="none" src="sr-bande-son-5.mp3"></audio></article><article class="sr-track" style="--low:#6b3016;--mid:#c79241;--high:#fff2c9;--phase:474deg">
+  <button class="sr-play" type="button" aria-label="Play Soundtrack 6" aria-pressed="false">
+  <span class="sr-disc" aria-hidden="true"><span></span></span>
+  <span class="sr-key" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></span></button>
+  <div class="sr-trackname"><h3>Soundtrack 6</h3><time>0:22</time></div><small>Studio Rage</small>
+  <div class="sr-wave"><input type="range" min="0" max="22" value="0" step=".1" aria-label="Seek · Soundtrack 6"></div>
+  <audio preload="none" src="sr-bande-son-6.mp3"></audio></article></div>
+ <div class="sr-credits"><small>© Studio Rage · All rights reserved</small><span role="status"></span></div></section>
 <section class="section websites" id="websites" data-cms-section="website-portfolio">
             <div class="section-head">
                 <div><p class="eyebrow">Live website portfolio</p><h2 class="section-title">Explore our websites.</h2></div>
