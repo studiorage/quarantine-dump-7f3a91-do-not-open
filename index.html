@@ -59,7 +59,7 @@
 .sr-tools .sr-igg{width:min(16vw,68px)}
 }
 </style>
-<link rel="stylesheet" href="packshots-style.css"><script defer src="packshots-gallery.js"></script><link rel="stylesheet" href="sr-music.css?v=5tracks"><script defer src="sr-music.js"></script></head>
+<link rel="stylesheet" href="packshots-style.css"><script defer src="packshots-gallery.js"></script><link rel="stylesheet" href="sr-music.css?v=5tracks"><script defer src="sr-music.js"></script><link rel="stylesheet" href="sr-jsh.css"></head>
 <body>
     <a class="skip-link" href="#main-content">Aller au contenu</a>
     <canvas class="pointer-fire" id="pointer-fire" aria-hidden="true"></canvas>
@@ -491,17 +491,31 @@
         
 
 
-<section class="section" id="about" data-cms-section="about-julie">
-            <div class="about-grid">
-                <div><img src="images/julie.webp" width="1200" height="1500" loading="lazy" alt="Portrait de Julie Amouzegar Kim" data-cms-field="julie-image" data-cms-type="image"></div>
-                <div>
-                    <p class="eyebrow">À propos de Julie</p>
-                    <h2 class="section-title">Du design au code.</h2><p class="lead">Je suis Julie Amouzegar Kim, designer de marque, développeuse web et artiste 3D.</p><p>Je code depuis 2010. Aujourd’hui, je conçois des identités visuelles, des sites et des outils sur mesure. Depuis le début des années 2020, j’utilise aussi des modèles d’IA locaux pour automatiser certaines étapes, avec un contrôle humain à chaque livraison.</p><p>Je travaille avec mon mari, Michaël Tcha, photographe et vidéaste professionnel, également spécialisé en modélisation 3D. Ensemble, nous combinons prises de vue et images de synthèse, du prototype à la campagne de lancement.</p></div>
-            </div>
-            <div class="education-grid" aria-label="Formations et qualifications">
+<section class="section" id="about" data-cms-section="about-julie"><div class="about-grid">
+<button class="cut" aria-haspopup="dialog" onclick="const dlg=document.getElementById('paper');const img=dlg.querySelector('img');if(!img.src)img.src=img.dataset.src;dlg.showModal();dlg.scrollTo(0,0)">
+<span class="photo"><img alt="Julie Amouzegar Kim" src="images/julie.webp" loading="lazy" width="1200" height="1500" data-cms-field="julie-image" data-cms-type="image"></span>
+<span class="label">Dans la presse</span>
+<span class="press"><span class="mast"><b>JSH</b><span>Journal Suisse<br>d’Horlogerie</span></span>
+<strong>« Du code et des valeurs :<br>elle s’appelle Julie… »</strong>
+<small>Portrait signé JAG · 1876 News</small>
+<span class="byline"><span class="read">Lire l’article du JSH</span><span class="arrow" aria-hidden="true">↗</span></span></span></button>
+<div class="bio"><div class="intro"><p class="eyebrow">À propos de Julie</p><h2 class="section-title">Du design au code.</h2>
+<p class="lead">Je m’appelle Julie Amouzegar Kim, j’ai 25 ans. Je suis designer de marque, développeuse web et artiste 3D.</p></div>
+<div class="rest"><p class="direct">Chez Studio Rage, c’est moi qui lis vos messages et qui vous réponds. Vous pouvez aussi m’appeler ou me rencontrer pour parler de votre projet.</p><p>Je code depuis 2010. En 2018, pendant mes études, je me suis lancée à mon compte. Entre 2018 et 2026, j’ai accompagné <strong>plus de 60 clients</strong> dans des secteurs aussi variés que la mode, l’horlogerie et la culture.</p>
+<p>J’ai souvent fait de vraies concessions pour accompagner de jeunes marques dès leurs débuts, avec le budget dont elles disposaient. Ma plus grande fierté, c’est d’en voir autant voler aujourd’hui de leurs propres ailes.</p>
+<p>Pour les projets qui mêlent photo, vidéo et 3D, je travaille aussi avec mon mari, Michaël Tcha, photographe, vidéaste et modeleur 3D.</p>
+</div></div></div>
+<section class="idea"><div><p class="eyebrow">Ma façon de travailler</p><h2 class="section-title">À l’heure de l’IA, qu’est-ce qui fait la différence ?</h2></div>
+<div class="copy"><p class="first">Ce qui vous a pris des années à perfectionner, vos clients le remarquent-ils en quelques secondes ?</p>
+<p>J’ai grandi et étudié auprès d’artisans, au point d’envisager longtemps de suivre leur voie. J’en ai gardé un profond attachement aux métiers d’art et au fait main. La mode et l’horlogerie ont affiné mon regard.</p>
+<p>Mes années de formation en programmation m’ont rendue particulièrement attentive à la confidentialité de vos données et à la sécurité de vos outils. J’entraîne mes propres modèles d’IA et je les ajuste finement <i>(fine-tuning)</i> pour qu’ils exécutent avec précision les tâches que je leur confie.</p>
+<p><strong>L’idée, elle, prend forme entre vous et moi.</strong> Il faut parfois concilier ce que vous aimez, ce que vos clients attendent et ce que permettent la matière, la technique et votre budget. C’est là que mon regard de designer entre en jeu, jusque dans le moindre détail.</p>
+<p>Le parcours de vos clients sur votre site m’obsède autant que les détails de vos produits. Que voient-ils en premier ? Où hésitent-ils ? Qu’est-ce qui les décide à acheter ? J’affine chaque détail du parcours pour qu’ils voient ce qui vous distingue et comprennent pourquoi vous choisir.</p></div></section>
+<section class="training"><p class="eyebrow">Formation et expérience</p><h2 class="section-title">Mon parcours.</h2>
+<div class="education-grid" aria-label="Formations et qualifications">
                 <article class="education-item">
                     <span class="education-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Zm3 2.2V16c3.8 2.7 8.2 2.7 12 0v-5.3M21 9v6"/></svg></span>
-                    <div><strong>Design graphique et design numérique</strong><span>Licence en Design Graphique et Master en Design Numérique à l'École Nationale Supérieure des Arts Appliqués et des Métiers d'Art, Paris XV.</span></div>
+                    <div><strong>Design graphique et numérique</strong><span>Licence en design graphique et master en design numérique à l’École nationale supérieure des arts appliqués et des métiers d’art, à Paris.</span></div>
                 </article>
                 <article class="education-item">
                     <span class="education-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2M3 6l5-3 5 3 6-4"/></svg></span>
@@ -513,11 +527,12 @@
                 </article>
             </div>
             <div class="experience-list">
-                <div class="experience-item"><strong>Mode de luxe &amp; digital</strong><span>Cinq ans d'expérience en communication visuelle, branding, production digitale et technologies créatives.</span></div>
-                <div class="experience-item"><strong>Horlogerie</strong><span>Trois ans d'expérience dans le secteur, avec une attention particulière aux détails produit, aux matières, au savoir-faire et à la communication de luxe.</span></div>
-                <div class="experience-item"><strong>Domaines professionnels</strong><span>Web design et développement, UX/UI, branding, identité visuelle, 3D/CGI, automatisation IA, technologies créatives, SEO, AEO et GEO.</span></div>
+                <div class="experience-item"><strong>Mode et luxe</strong><span>Huit ans d’expérience en communication visuelle, branding, production digitale et technologies créatives.</span></div>
+                <div class="experience-item"><strong>Horlogerie</strong><span>Trois ans d’expérience dans la mise en valeur des montres, des matières et des savoir-faire artisanaux.</span></div>
+                <div class="experience-item"><strong>Indépendante depuis 2018</strong><span>Plus de 60 clients entre 2018 et 2026. Identités de marque, sites web, 3D et outils sur mesure.</span></div>
             </div>
-        </section>
+        <p class="notes">Dessin aux Arts Décoratifs de Paris · Plusieurs expositions à la Paris Design Week</p><p class="notes veille"><strong>Veille sur l’IA depuis 2021</strong> · J’explore régulièrement de nouvelles façons d’utiliser l’IA en création visuelle et en développement web.</p></section><dialog onclick="if(event.target===this)this.close()" id="paper" aria-label="Article du Journal Suisse d’Horlogerie"><div class="bar"><span>JSH · 1876 News</span><button onclick="this.textContent=this.closest('dialog').classList.toggle('large')?'Réduire':'Agrandir'">Agrandir</button><button onclick="this.closest('dialog').close()">Fermer ×</button></div><img data-src="jsh-julie.png" alt="Du code et des valeurs : elle s’appelle Julie… Article signé JAG, 1876 News."></dialog>
+</section>
         
 
         

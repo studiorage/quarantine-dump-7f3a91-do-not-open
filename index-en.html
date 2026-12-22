@@ -59,7 +59,7 @@
 .sr-tools .sr-igg{width:min(16vw,68px)}
 }
 </style>
-<link rel="stylesheet" href="packshots-style.css"><script defer src="packshots-gallery.js"></script><link rel="stylesheet" href="sr-music.css?v=5tracks"><script defer src="sr-music.js"></script></head>
+<link rel="stylesheet" href="packshots-style.css"><script defer src="packshots-gallery.js"></script><link rel="stylesheet" href="sr-music.css?v=5tracks"><script defer src="sr-music.js"></script><link rel="stylesheet" href="sr-jsh.css"></head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <canvas class="pointer-fire" id="pointer-fire" aria-hidden="true"></canvas>
@@ -491,17 +491,31 @@
         
 
 
-<section class="section" id="about" data-cms-section="about-julie">
-            <div class="about-grid">
-                <div><img src="images/julie.webp" width="1200" height="1500" loading="lazy" alt="Portrait of Julie Amouzegar Kim" data-cms-field="julie-image" data-cms-type="image"></div>
-                <div>
-                    <p class="eyebrow">About Julie</p>
-                    <h2 class="section-title">From design to code.</h2><p class="lead">I’m Julie Amouzegar Kim, a brand designer, web developer and 3D artist.</p><p>I’ve been coding since 2010. Today I build visual identities, websites and bespoke tools. Since the early 2020s, I’ve also used local AI models to automate parts of my process, personally reviewing the work before delivery.</p><p>I work with my husband, Michaël Tcha, a professional photographer, videographer and 3D modeller. Together, we combine photography, film and CGI, from the first prototype to the launch campaign.</p></div>
-            </div>
-            <div class="education-grid" aria-label="Education and professional training">
+<section class="section" id="about" data-cms-section="about-julie"><div class="about-grid">
+<button class="cut" aria-haspopup="dialog" onclick="const dlg=document.getElementById('paper');const img=dlg.querySelector('img');if(!img.src)img.src=img.dataset.src;dlg.showModal();dlg.scrollTo(0,0)">
+<span class="photo"><img alt="Julie Amouzegar Kim" src="images/julie.webp" loading="lazy" width="1200" height="1500" data-cms-field="julie-image" data-cms-type="image"></span>
+<span class="label">In the press</span>
+<span class="press"><span class="mast"><b>JSH</b><span>Journal Suisse<br>d’Horlogerie</span></span>
+<strong>« Du code et des valeurs :<br>elle s’appelle Julie… »</strong>
+<small>Profile by JAG · 1876 News</small>
+<span class="byline"><span class="read">Read the JSH article in French</span><span class="arrow" aria-hidden="true">↗</span></span></span></button>
+<div class="bio"><div class="intro"><p class="eyebrow">About Julie</p><h2 class="section-title">From design to code.</h2>
+<p class="lead">I’m Julie Amouzegar Kim, a 25-year-old brand designer, web developer and 3D artist.</p></div>
+<div class="rest"><p class="direct">At Studio Rage, I read and reply to your messages personally. You’re also welcome to call me or meet in person to talk about your project.</p><p>I’ve been coding since 2010. In 2018, while still studying, I started freelancing. Between 2018 and 2026, I worked with <strong>over 60 clients</strong> across fashion, watchmaking, culture and other fields.</p>
+<p>I’ve often gone out of my way to help young brands get started on the budgets they had. Seeing so many of them thrive on their own today is what makes me proudest.</p>
+<p>On projects that bring together photography, video and 3D, I also work with my husband, Michaël Tcha, a photographer, filmmaker and 3D modeller.</p>
+</div></div></div>
+<section class="idea"><div><p class="eyebrow">How I work</p><h2 class="section-title">What makes the difference in the age of AI?</h2></div>
+<div class="copy"><p class="first">Can your customers spot in seconds what took you years to perfect?</p>
+<p>I grew up and studied alongside artisans. For a long time, I thought I’d follow in their footsteps. I still feel deeply connected to traditional crafts and handmade work. Fashion and watchmaking have sharpened my eye for detail.</p>
+<p>Years of training in programming have made me especially mindful of your data privacy and the security of your tools. I train my own AI models and use <i>fine-tuning</i> to make sure they carry out specific tasks precisely.</p>
+<p><strong>The idea itself takes shape between us.</strong> Sometimes we have to reconcile what you love with what your customers expect and what your materials, technology and budget allow. That’s where my eye as a designer comes in, down to the smallest detail.</p>
+<p>I’m as fascinated by the way customers move through your website as I am by the details of your products. What catches their eye first? Where do they hesitate? What makes them buy? I refine each step so they can see what sets you apart and why they should choose you.</p></div></section>
+<section class="training"><p class="eyebrow">Education and experience</p><h2 class="section-title">My background.</h2>
+<div class="education-grid" aria-label="Education and qualifications">
                 <article class="education-item">
                     <span class="education-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Zm3 2.2V16c3.8 2.7 8.2 2.7 12 0v-5.3M21 9v6"/></svg></span>
-                    <div><strong>Graphic and digital design</strong><span>Bachelor's degree in Graphic Design and Master's degree in Digital Design at the École Nationale Supérieure des Arts Appliqués et des Métiers d'Art, Paris 15th.</span></div>
+                    <div><strong>Graphic and digital design</strong><span>Bachelor’s in graphic design and master’s in digital design at the École nationale supérieure des arts appliqués et des métiers d’art in Paris.</span></div>
                 </article>
                 <article class="education-item">
                     <span class="education-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2M3 6l5-3 5 3 6-4"/></svg></span>
@@ -509,15 +523,16 @@
                 </article>
                 <article class="education-item">
                     <span class="education-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-13-4 16"/></svg></span>
-                    <div><strong>Development and creative technology</strong><span>Development training at Xemantic in Berlin.</span></div>
+                    <div><strong>Development and creative technology</strong><span>Trained in software development at Xemantic in Berlin.</span></div>
                 </article>
             </div>
             <div class="experience-list">
-                <div class="experience-item"><strong>Luxury fashion &amp; digital</strong><span>Five years of experience across visual communication, branding, digital production and creative technology.</span></div>
-                <div class="experience-item"><strong>Watchmaking</strong><span>Three years of industry experience, with close attention to product detail, materials, craftsmanship and luxury communication.</span></div>
-                <div class="experience-item"><strong>Professional scope</strong><span>Web design and development, UX/UI, branding, visual identity, 3D/CGI, AI automation, creative technology, SEO, AEO and GEO.</span></div>
+                <div class="experience-item"><strong>Fashion and luxury</strong><span>Eight years in visual communication, branding, digital production and creative technology.</span></div>
+                <div class="experience-item"><strong>Watchmaking</strong><span>Three years showcasing timepieces, materials and craftsmanship.</span></div>
+                <div class="experience-item"><strong>Independent since 2018</strong><span>Over 60 clients between 2018 and 2026. Brand identities, websites, 3D and bespoke tools.</span></div>
             </div>
-        </section>
+        <p class="notes">Drawing at the Arts Décoratifs in Paris · Exhibited several times at Paris Design Week</p><p class="notes veille"><strong>Following AI developments since 2021</strong> · I regularly explore new ways to use AI in visual design and web development.</p></section><dialog onclick="if(event.target===this)this.close()" id="paper" aria-label="Article from the Journal Suisse d’Horlogerie"><div class="bar"><span>JSH · 1876 News</span><button onclick="this.textContent=this.closest('dialog').classList.toggle('large')?'Reduce':'Enlarge'">Enlarge</button><button onclick="this.closest('dialog').close()">Close ×</button></div><img data-src="jsh-julie.png" alt="Du code et des valeurs : elle s’appelle Julie… Article by JAG, 1876 News."></dialog>
+</section>
         
 
         
