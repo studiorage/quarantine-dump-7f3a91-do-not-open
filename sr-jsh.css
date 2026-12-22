@@ -9,7 +9,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cut{width:100%;display:block;background:none;border:0;padding:0;text-align:left}
 .photo{display:block;aspect-ratio:1.43;overflow:hidden;border-radius:18px;position:relative}
 & .photo img{position:absolute;width:121%;aspect-ratio:auto!important;object-fit:fill!important;height:auto!important;max-width:none;left:-11.32%;top:-2.9%;border-radius:0;transition:transform .5s}
-.cut:hover img{transform:scale(1.035)}
+
 .press{padding-top:19px}
 .press strong{font:italic clamp(20px,1.8vw,30px)/1.14 var(--font-editorial);display:block;margin:5px 0 10px}
 .press small{color:#aaa;font-size:13px}
@@ -72,3 +72,12 @@ dialog.large img{width:max(100%,950px)}
 & .bio .rest .direct{border-left:2px solid #06f;color:#eee;padding-left:18px;margin:1.3em 0}
 & .training .notes{color:#bcbcbc;font-size:16px;line-height:1.5;margin:24px 0 0}
 & .training .veille{margin-top:10px} & .training .veille strong{display:inline;font:inherit;color:#fff;letter-spacing:normal}}body:has(#paper[open]){overflow:hidden}#paper .bar{left:0}#paper img{max-width:none;height:auto}#about .cut{cursor:pointer}
+#about .copy,#about .bio{font-size:clamp(16px,1.18vw,21px);width:100%;max-width:58ch;min-width:0}
+#about .copy p,#about .bio p:not(.eyebrow){max-width:none;width:100%;text-wrap:pretty}
+#about .copy p.first,#about .bio p.lead{text-wrap:balance}
+#about .cut .photo{background:#180808;isolation:isolate}
+#about .cut .photo img{transform:scale(1)!important;transition:transform .75s cubic-bezier(.22,.61,.36,1)!important;border-radius:0!important}
+#about .photo::after{content:"Photography by Michael Tcha";position:absolute;inset:auto 0 0;padding:48px clamp(14px,1.4vw,26px) 16px;pointer-events:none;text-align:right;font:400 clamp(11px,.75vw,14px)/1.35 var(--font-body);letter-spacing:.015em;color:white;text-shadow:0 1px 4px #0009;background:linear-gradient(transparent,rgba(0,0,0,.56))}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ #about .cut .photo:hover img{transform:scale(1.035)!important}
+}
