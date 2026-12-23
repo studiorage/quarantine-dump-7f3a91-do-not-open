@@ -1,0 +1,142 @@
+name: Portfolio Studio Rage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/portfolio.yml']
+permissions: {}
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - run: |
+          python -m pip install playwright==1.56.0 Pillow==11.3.0
+          python -m playwright install chromium --only-shell
+      - name: Archives visuelles et navigation locale
+        shell: python
+        run: |
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          from PIL import Image,ImageStat
+          from urllib.parse import urlsplit,urldefrag
+          import io,re,html,concurrent.futures
+          sites=dict(schaefer='schaefer-and-companions.art/',wonderful='wonderfultimes-sa.github.io/vitrine/',festival='festival-suisse-horlogerie.ch/',whitestar='www.whitestar-watch.ch/',chirivi='michel-chirivi.ch/',deco='decobrassus.ch/',uttins='www.eglise-uttins-yverdon.ch/',michaelens='michaelens-studio.ch/')
+          exclude=re.compile(r'cart|basket|checkout|payment|panier|paiement|account|login|register|sign-in|contact|commande|privacy|terms|legal|cookie|mentions|wp-|admin|password|order|polic|refund|shipping|livraison|buy-now|subscribe|\.pdf|\.jpg|\.png|\.zip',re.I)
+          def host(u): return urlsplit(u).hostname.removeprefix('www.')
+          def capture(item):
+           k,domain=item
+           root='https://'+domain
+           d=Path('archives',k);d.mkdir(parents=True,exist_ok=True)
+           with sync_playwright() as pw:
+            b=pw.chromium.launch()
+            urls=[root]; results={};aliases={}
+            for j,u in enumerate(urls):
+             for w,h,mode in [(1440,900,'d'),(390,844,'m')]:
+              c=b.new_context(viewport=dict(width=w,height=h),locale='fr-CH',service_workers='block',accept_downloads=False)
+              p=c.new_page();p.set_default_timeout(5000)
+              try:
+               def route(r):
+                q=r.request
+                if q.method not in ('GET','HEAD') or (q.is_navigation_request() and (not q.url.startswith('https://') or host(q.url)!=host(root) or exclude.search(urlsplit(q.url).path))):return r.abort()
+                r.continue_()
+               p.route('**/*',route)
+               res=p.goto(u,wait_until='domcontentloaded',timeout=35000)
+               if not res or res.status>=400:raise ValueError(res.status if res else 'offline')
+               p.wait_for_timeout(3300 if not j else 1800)
+               if re.search('just a moment|attention required|access denied|captcha|404 not|domain for sale|domain parked|security verification',p.title(),re.I):raise ValueError('unavailable')
+               aliases[urldefrag(p.url)[0]]=j
+               reject=p.get_by_role('button',name=re.compile('^(tout refuser|refuser|reject all|decline|deny|refuser tout|uniquement nécessaires)$',re.I)).first
+               if reject.is_visible():reject.click(timeout=1800)
+               p.add_style_tag(content='html,body{scroll-behavior:auto!important;scroll-snap-type:none!important}::-webkit-scrollbar{display:none!important}')
+               p.evaluate('()=>{for(const i of document.images)i.loading="eager";for(const v of document.querySelectorAll("video")){v.muted=true;v.play().catch(()=>{})}}')
+               if j==0 and mode=='d':
+                for a in p.locator('a[href]').evaluate_all('els=>els.map(a=>a.href)'):
+                 if len(urls)>=4:break
+                 if not isinstance(a,str) or not a.startswith('https://') or not a.isascii():continue
+                 a=urldefrag(a)[0];v=urlsplit(a)
+                 if v.netloc==urlsplit(p.url).netloc and not v.query and v.path.startswith(urlsplit(root).path) and not exclude.search(v.path) and a not in urls and a!=p.url and v.path.strip('/') not in ('','fr','en','de','it'):urls.append(a)
+               tiles=[];links=[];top=0
+               for n in range(36):
+                y=p.evaluate('(a)=>{window.scrollTo(0,a);return scrollY}',top)
+                p.wait_for_timeout(850 if n else 1350)
+                y,total=p.evaluate('()=>[Math.round(scrollY),document.documentElement.scrollHeight]')
+                if y+h<=top:break
+                if n:p.evaluate('''()=>{for(let e of document.querySelectorAll('body *')){let s=getComputedStyle(e);if(['fixed','sticky'].includes(s.position)&&e.offsetHeight<innerHeight*.32)e.style.setProperty('visibility','hidden','important')}}''')
+                im=Image.open(io.BytesIO(p.screenshot(timeout=12000))).convert('RGB')
+                if not n and max(ImageStat.Stat(im).stddev)<3:raise ValueError('blank')
+                crop=max(0,top-y);im=im.crop((0,crop,w,h))
+                name=f'{j}{mode}-{n}.webp';im.save(d/name,quality=87,method=4)
+                tiles.append(f'<img src="{name}" width="{w}" height="{im.height}" alt="" loading="lazy">')
+                for a,x,z,ww,hh in p.evaluate('''()=>Array.from(document.links,a=>{let r=a.getBoundingClientRect();return [a.href,r.x,r.y,r.width,r.height]}).filter(v=>v[3]>3&&v[4]>3&&v[2]>=0&&v[2]<innerHeight)'''):
+                 if isinstance(a,str) and a.startswith('https:') and z>=crop:links.append((urldefrag(a)[0],x,top+z-crop,ww,hh))
+                top+=im.height
+                if top>=total:break
+               results[j,mode]=(tiles,links,top,w)
+               print(k,j,mode,top,flush=True)
+              except Exception as ex:print(k,j,mode,type(ex).__name__,str(ex)[:80],flush=True)
+              finally:c.close()
+            b.close()
+            good={i for i in range(len(urls)) if (i,'d') in results}
+            if 0 not in good:return
+            def file(i):return 'index.html' if i==0 else f'page-{i}.html'
+            for i in sorted(good):
+             out='''<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'"><title>Archive · Studio Rage</title><style>*{margin:0}body{background:#141414}main{position:relative}img{display:block;width:100%;height:auto}a{position:absolute}aside{position:fixed;bottom:10px;right:10px;background:#161616e6;color:white;font:12px system-ui;padding:6px 11px;border-radius:20px}aside a{position:static;color:white}.m{display:none}@media(max-width:680px){.m{display:block}.d+.m{display:block}.d:has(+.m){display:none}}</style>'''
+             for mode in ['d','m']:
+              if (i,mode) not in results:continue
+              tiles,links,H,W=results[i,mode];out+=f'<main class="{mode}">'+''.join(tiles)
+              for a,x,y,w,h in links:
+               target=aliases.get(a,urls.index(a) if a in urls else -1)
+               if target in good and target!=i:out+=f'<a aria-label="Page {target+1}" href="{file(target)}" style="left:{100*x/W:.3f}%;top:{100*y/H:.3f}%;width:{100*w/W:.3f}%;height:{100*h/H:.3f}%"></a>'
+              out+='</main>'
+             out+='<aside>'+('<a href="index.html">← Accueil</a> · ' if i else '')+'Archive Studio Rage</aside></html>'
+             (d/file(i)).write_text(out)
+            used=''.join(f.read_text() for f in d.glob('*.html'))
+            for f in d.glob('*.webp'):
+             if f.name not in used:f.unlink()
+          with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(capture,sites.items()))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portfolio
+          path: archives/
+          retention-days: 2
+  prepare:
+    needs: capture
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /index.html
+            /index-en.html
+            /entreprises/index.html
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: portfolio
+          path: archives
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          keys='schaefer wonderful festival whitestar chirivi deco uttins michaelens'.split()
+          for name in ['index.html','index-en.html','entreprises/index.html']:
+           p=Path(name);s=p.read_text();attr='data-preview' if '/' in name else 'data-src'
+           def replace(m):
+            tag=m[0];v=tag.split(attr+'="')[1].split('"')[0]
+            for k,key in zip(keys,['store=schaefer','wonderfultimes-sa.github.io','festival-suisse','store=whitestar','michel-chirivi','decobrassus','eglise-uttins','michaelens-studio']):
+             if key in v and Path('archives',k,'index.html').exists():
+              return tag.replace(v,'/archives/'+k+'/index.html').replace('Aperçu en direct de','Archive de').replace('Aperçu interactif de','Archive de').replace('Live preview of','Archive of').replace('Interactive preview of','Archive of')
+            return tag
+           new=re.sub(r'<(?:iframe|div)\b[^>]*?'+attr+r'="https://[^>]+>',replace,s)
+           print(name,new.count('/archives/'))
+           assert new!=s
+           p.write_text(new.replace('Chargement du site en direct...','Chargement de l’aperçu…').replace('Loading live website...','Loading preview…'))
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse archives index.html index-en.html entreprises/index.html
+          git commit -m 'Conserver les aperçus Studio Rage et PME hors des boutiques'
+          git push origin HEAD:refs/heads/portfolio-$GITHUB_RUN_ID
